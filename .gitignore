@@ -9,3 +9,7 @@ node_modules/
 .impeccable/build/
 .impeccable/config.local.json
 .DS_Store
+
+# Python bytecode (skill scripts)
+__pycache__/
+*.pyc
