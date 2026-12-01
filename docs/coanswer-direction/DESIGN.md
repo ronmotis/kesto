@@ -1,0 +1,79 @@
+# Design direction: CoAnswer homepage (DRAFT, pending visual approval)
+
+Status: three candidate directions. None is locked. After the user approves a ChatGPT mockup, the chosen one becomes the final DESIGN.md and the other two are removed.
+
+## Information architecture (all directions)
+
+1. **Nav:** CoAnswer wordmark · Practice · Pricing · Our Story · Sign In (plus the primary action)
+2. **Hero + live widget:** headline, subheadline, and the **"Answer one question out loud"** widget. Pick a category chip, read the question, record or type, see STAR marks and a level.
+3. **What the score means:** a STAR breakdown of one sample answer, labelled *Sample*, plus the L3–L7 level ladder.
+4. **Four training modes** in one labelled selector (Real-Time · Silent Accumulation · Spectator Critique · Reverse Interviewing), not four equal cards.
+5. **Six categories:** Impact, Collaboration, Systems, Conflict, Growth, Surprise.
+6. **Pricing:** Free $0 / Pro $39 / Premium $69, as listed on the site.
+7. **Proof:** only claims the owner confirms. Testimonials keep name and role exactly as given.
+8. **Close:** the widget again, with a different question ("Try another question").
+
+User journey: lands → understands STAR scoring from the hero → answers one question (free question 1 of 3) → sees a marked-up result → /onboarding → plan choice later.
+
+## Cliché kill list (banned)
+
+1. **Dark-mode "AI starfield":** near-black ground, purple-to-orange gradient wordmark, glowing particle or constellation nodes, neon glows. The current site uses all of these.
+2. **Floating fake-app window:** a tilted browser frame with red/yellow/green traffic-light dots and glassy metric tiles as the hero visual.
+3. **Borrowed-prestige furniture:** an endless Fortune-500 logo marquee, initial-letter avatar testimonial cards, stock handshake/suit photography, robot or brain-circuit illustrations.
+
+## Anti-slop rules (all directions)
+
+- No gradients on text. No glassmorphism. No glow shadows. No emoji icons.
+- No row of three equal feature cards. No centred-headline-over-cards template. No split hero with a device mockup.
+- Figures use tabular numerals. Any sample data on screen is labelled *Sample*.
+- One accent colour does the "act now" job. Nothing else uses it.
+- Do not set Inter as the primary face. It is the incumbent's look.
+- Copy is short, concrete and second person. No "unlock", "supercharge" or "revolutionize".
+
+---
+
+## Direction A: "The Annual Report" (assigned)
+
+**Thesis:** CoAnswer users are aiming at Fortune 500 companies. The artifact those companies publish about themselves is the annual report. The page treats *your answer* as that report: audited, figured, charted.
+
+- **Palette:** Bond White (warm uncoated paper, #F4F1EA) ground · Ledger Ink (blue-black, #141821) text · Graphite rule (#8A8C90) hairlines · **Audit Vermilion (#E0401B)**, used only for the primary action and the single key figure per section · Pale Ledger Sage (#DDE5D6) table fills behind confirmed STAR rows.
+- **Type:** sharp high-contrast editorial serif for headlines (build: Newsreader Display, or GT Sectra if licensed) · Swiss neo-grotesk for UI and body (build: Hanken Grotesk) · tabular mono for every figure (build: IBM Plex Mono).
+- **Geometry:** 12-column grid with a hard 3-column left index margin carrying section numbers (01 / 02 / 03) and running heads. Hairline rules, no cards, no rounded boxes (radius 2px max). Asymmetric hero: headline across columns 1–7, report spread across 6–12, overlapping.
+- **Visual:** a black-and-white documentary portrait in the annual-report tradition (a candidate mid-sentence, rehearsing aloud at a kitchen table, window light). It is a stock/commissioned placeholder, labelled for replacement. Beside it, a "Statement of Answer" table: S/T/A/R rows with ✓/!, key figures 82 · L5 · 87% marked *Sample*, and the L3–L7 ladder drawn as a report bar chart.
+- **Raise (from the declined cassette-deck challenger):** every training mode gets its own labelled position in one selector, so no function hides in a generic card.
+- **Raise (from the declined 16mm-film challenger):** practice history and session results are banded in strict numbered rows, frame by frame.
+- **Raise (from the declined Push Pin poster challenger):** each section has exactly one emblematic key figure as its anchor.
+- **Risk:** it can read cold or "finance". The portrait and the vermilion action have to carry the warmth.
+
+## Direction B: "The Red-Pen Proof" (Impeccable's pick)
+
+**Thesis:** "Your Answers, Perfected" is an editing promise. The page is a galley proof of a candidate's answer, marked up by an editor: CoAnswer's AI.
+
+- **Palette:** Galley Cream (#F3ECDD) paper with a faint baseline grid · Typewriter Black (#1B1A17) set text · **Editor's Red (#CF2A1E)** proof marks and the primary action · Non-Repro Blue (#4A78BC) margin tags (S, T, A, R) and AI notes.
+- **Type:** bookish text serif for the answer itself (build: Source Serif 4) · narrow grotesk caps for UI labels (build: Archivo Narrow) · proof marks drawn as real vector proofreader symbols (caret, strike, circle, pilcrow), **not** a handwriting font.
+- **Geometry:** one wide galley column offset left, a broad right margin where notes live, and margin tags hanging outside the text measure.
+- **Visual:** the hero *is* the marked-up answer. "We" is circled with "I? (own the Action)". "A lot of" is struck through and flagged "vague". A result sentence is underlined with "quantify". A circled score sits at the foot: "82 · L5 · Sample".
+- **Risk:** this is the most literal and most familiar reading of the brand line. Proof marks must stay legible as UI, not turn into decoration.
+
+## Direction C: "The STAR Step Sequencer" (competitive challenger, rhythm-machine world)
+
+**Thesis:** a strong STAR answer has rhythm: short Situation, short Task, long Action, a landed Result. The page is an early-80s step sequencer that plays your answer back as a pattern.
+
+- **Palette:** Panel Charcoal (#27272B) ground (warm and matte, not the banned starfield) · step keys quartered Situation Red (#E2412E) · Task Orange (#F08A24) · Action Yellow (#F2C230) · Result Key-White (#EDE8DC) · silkscreen white labels · lit LEDs as the only glow.
+- **Type:** wide grotesk silkscreen caps for labels (build: Archivo Expanded) · red segmented readout for score and level (build: DSEG7) · plain grotesk body.
+- **Geometry:** a sixteen-step row runs the full width of the hero as the page's one unbroken line. Sections are pattern "banks" (A Modes, B Categories, C Pricing).
+- **Visual:** a hardware-faithful panel with the candidate's answer as 16 lit steps, coloured by STAR component. The chase light sweeps during playback, and a weak step shows an unlit key with the note "Action too short".
+- **Verdict:** competitive. It holds product clarity (STAR as timing) but loses audience identification against A.
+- **Risk:** dark ground, and it could read as a music product unless the copy is very direct.
+
+## Declined challengers (kept as raises, no mockup)
+
+- Push Pin poster (flat candy illustration): declined. Kept: one anchor figure per section.
+- ANSI BBS night board: declined, too close to the banned dark-tech look. Kept: numbered section exits.
+- 16mm hand-processed film: declined. Kept: frame-by-frame numbered history rows.
+- Bioluminescent plankton: declined, a variant of the banned starfield.
+- Cassette-deck fascia: declined. Kept: one labelled position per training mode.
+
+## Standing exit
+
+The category standard played straight (a clean SaaS light page). Available on request; not recommended.
