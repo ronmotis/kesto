@@ -117,3 +117,18 @@ Shared conversion widget: **"Your interviewer is ready"**. The avatar asks one r
 - R2-C "Word Weather": moves up to second. It reads in plain language for any job seeker.
 - R2-A "Signal / Noise": moves down. The austere data-art look is the least relatable for a general job-seeker audience. It stays available.
 - All options: "Level L3–L7" is reframed as "See what level your answer lands at", and the free questions are made prominent.
+
+## Competitor read: liveinterview.ai (rendered 2026-12-02)
+
+**What it sells (from its own copy):** real-time help *during* the actual interview. "Our AI Assistant delivers perfect responses in real-time as you interview." It "listens to the interviewer's questions" and shows "AI-generated answers displayed silently on your screen" on Zoom, Teams, Meet, Skype and Webex.
+
+**Look:** white ground, Inter, electric-blue highlighted headline words, a pill badge above the H1, a fake window with traffic-light dots showing a question next to an AI suggestion, a pill CTA, an avatar stack with five stars, a "Hired at" logo wall, a stat band (200,000 / 10X / 93% / 50+) and a testimonial wall.
+
+**Positioning wedge for CoAnswer:** the competitor hands you an answer during the interview. CoAnswer trains *your own* answer before it, with an AI interviewer to practise against. The homepage never shows an AI-written answer, only feedback on the visitor's own words.
+
+**Additions to the kill list:**
+- pill "AI-Powered …" badge above the headline
+- accent-coloured words inside the headline
+- avatar stack plus star row under the CTA
+- a big-number stat band
+- side-by-side "question / AI suggestion" panes
