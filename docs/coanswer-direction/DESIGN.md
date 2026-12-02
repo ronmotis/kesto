@@ -77,3 +77,36 @@ User journey: lands → understands STAR scoring from the hero → answers one q
 ## Standing exit
 
 The category standard played straight (a clean SaaS light page). Available on request; not recommended.
+
+---
+
+# Round 2 (bolder register, user-steered, 2026-12-02)
+
+User brief: a showstopper unlike anything in the category that gets people talking, with an **AI video-avatar interviewer** at the centre. Every round-1 direction is eliminated.
+
+Product grounding for the avatar: the site lists "Persona Video (30 min)" (Premium) and "5+ interviewer voices" (Pro). The homepage avatar is a taste of that feature, always labelled "AI interviewer", with captions on by default, muted autoplay, and a type-instead path. The owner must confirm whether CoAnswer's own Persona Video interviewer can be used on the homepage.
+
+Shared conversion widget: **"Your interviewer is ready"**. The avatar asks one real category question on video. The visitor answers out loud (or types), and the page reacts to their answer in each world's own grammar. "Free question 1 of 3."
+
+## R2-A: "Signal / Noise" (lead, by deal order): data-sublime field, pure black and white
+- The interviewer appears as high-contrast monochrome video inside walls of hairline barcode columns. The visitor's voice draws a live sine lattice that splits into four frequency bands: S, T, A, R. Dense monospace figures run down the margin.
+- Palette: pure black and pure white only. The primary action is a full inverted block. One full-frame inversion marks the moment the score lands.
+- Type: one monospace face at data density, plus a monumental mono headline.
+- Risk: cold and austere. Strobing must stop completely under reduced motion.
+
+## R2-B: "On Air" (strongest alternate: beats the lead on audience identification and product clarity)
+- The interview is a live broadcast. The avatar fills a studio feed with burned-in timecode, a REC light and a lower-third chyron. A news-style crawl at the foot reports live STAR feedback. Tracking noise in the feed clears as the answer gets sharper.
+- Palette: studio black field, SMPTE bar primaries used only as functional colour (one colour per STAR component), and tally-light red for the live/primary action.
+- Type: broadcast monospace timecode, condensed caps for the chyron, plain grotesk body.
+- Risk: a dark ground. It differs from the banned purple starfield in being flat, matte and primary-coloured with no glow, but it must stay that way.
+
+## R2-C: "Word Weather" (competitive: holds product clarity)
+- Paper-white field. As the visitor answers the avatar, their words become matter. Owned, specific words ("I led", "cut churn 18%") condense into monumental black type. Vague words ("kind of", "a lot of", "we") break into grey rain and drift off the page.
+- Palette: paper white, storm-letter black, rain grey, and one silver flash for words mid-transformation. The primary action is solid black.
+- Type: one monumental grotesk that behaves as matter.
+- Risk: the physics must never make text unreadable. Each transformation needs a plain-text log.
+
+## Other round-2 verdicts
+- Midnight transit map (career path as rail lines, L3–L7 as stations): competitive. Held back because the hand already has three full cards. Available on request.
+- Particle-detector event display: declined, too close to the banned dark sci-fi look. Kept: confidence shown as line weight in score visuals.
+- Cephalopod skin display: declined. Kept: a single flash colour marks only the active signal.
