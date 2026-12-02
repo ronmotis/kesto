@@ -132,3 +132,25 @@ Shared conversion widget: **"Your interviewer is ready"**. The avatar asks one r
 - avatar stack plus star row under the CTA
 - a big-number stat band
 - side-by-side "question / AI suggestion" panes
+
+## Round 3: "The Call" (user steer, 2026-12-02: On Air, leaning toward a Teams/Zoom-style video call)
+
+**Thesis:** the page is the video call the job seeker will actually sit in, as a rehearsal. The interviewer tile is the AI avatar. The call's own controls are the site's controls.
+
+**Trade-dress rule:** the page uses generic video-call grammar only (participant tiles, self-view, control bar, captions, side panel). No Microsoft Teams or Zoom names, logos, icons, layouts copied one-to-one, or brand colours (no Teams indigo-purple, no Zoom blue).
+
+**Positioning guard:** the competitor runs as an overlay on real Zoom/Teams calls. CoAnswer's call is labelled a rehearsal everywhere. The side panel is a Coach panel that gives feedback after the visitor answers, never suggested answers.
+
+**Carried from On Air:** live captions colour-coded by STAR component, the timecode, and the "go live" energy.
+
+**Palette:** call-room graphite (#1C1D20) frame, softer tile graphite (#2A2B30), warm white text (#F2EFE9). Accept/primary is "pick-up green" (#25B35A). Leave is a muted red used only on the hang-up control. STAR caption colours: S yellow #E8C21A, T cyan #19B5C8, A green #3DB04B, R magenta #C8338F.
+
+**Type:** a clean, friendly UI grotesk (not Inter). Tabular mono for the timer and score.
+
+**Variants:**
+- A "In the Call": the hero is the full call layout.
+- B "Incoming Call": the hero is a ringing call card from the AI interviewer (Accept = start the free question), with the call layout as the next section.
+
+**Risk:** familiarity. A call UI can read as a product screenshot. The showstopper has to come from scale (a full-bleed call), the ringing moment, and live STAR captions.
+
+**Open product question:** does CoAnswer's practice actually run in a video-call-style room? Unverified.
