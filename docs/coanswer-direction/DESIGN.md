@@ -110,3 +110,10 @@ Shared conversion widget: **"Your interviewer is ready"**. The avatar asks one r
 - Midnight transit map (career path as rail lines, L3–L7 as stations): competitive. Held back because the hand already has three full cards. Available on request.
 - Particle-detector event display: declined, too close to the banned dark sci-fi look. Kept: confidence shown as line weight in score visuals.
 - Cephalopod skin display: declined. Kept: a single flash colour marks only the active signal.
+
+## Round 2 re-weighing: primary audience is job seekers (user, 2026-12-02)
+
+- R2-B "On Air": still the strongest. Being put on the spot is universal to job seekers. Chyron and ticker copy changed to drop L-level jargon.
+- R2-C "Word Weather": moves up to second. It reads in plain language for any job seeker.
+- R2-A "Signal / Noise": moves down. The austere data-art look is the least relatable for a general job-seeker audience. It stays available.
+- All options: "Level L3–L7" is reframed as "See what level your answer lands at", and the free questions are made prominent.

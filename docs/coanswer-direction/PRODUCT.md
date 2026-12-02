@@ -36,8 +36,10 @@ Web. Marketing homepage (Persuade mode). The product app lives at /onboarding, /
 
 ## Users
 
-- Primary: job candidates preparing for behavioral interviews at large companies (the site names tech, healthcare, finance and more).
-- [Inference] They are anxious, short on time, and practising alone, often late at night or between other work. This comes from the site's "from anxious to offer-ready" line, not from user research.
+- **Primary audience: job seekers.** Stated by the user on 2026-12-02. This is the main target, broader than candidates for big-tech roles.
+- They need to prepare for behavioral interviews in any industry. The site lists tech, healthcare, finance, energy, retail, logistics and more.
+- [Inference] Many are anxious, short on time and practising alone. This comes from the site's "from anxious to offer-ready" line, not from user research.
+- Copy rule: speak plain job-seeker language. Tech-ladder jargon (L3–L7, FAANG) is explained or kept secondary, never headlined.
 
 ## Evidence on hand (site-stated, UNVERIFIED)
 
